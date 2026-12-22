@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#11172c"/><stop offset=".55" stop-color="#224f72"/><stop offset="1" stop-color="#e34a75"/></linearGradient><linearGradient id="road" x2="0" y2="1"><stop stop-color="#34334c"/><stop offset="1" stop-color="#0e101b"/></linearGradient></defs>
+  <path fill="url(#b)" d="M0 0h960v600H0z"/><circle cx="727" cy="150" r="72" fill="#ffb95a"/>
+  <path fill="#1a263c" d="m0 326 155-194 92 136 161-206 161 214 117-114 274 177v107H0z"/>
+  <path fill="#222238" d="M0 369h960v231H0z"/><path fill="url(#road)" d="m338 363 280 0 230 237H107z"/>
+  <path stroke="#f2dc83" stroke-width="7" d="m473 368-20 66m-22 63-23 75m98-242 13 67m13 61 18 76"/>
+  <path fill="#fa4f83" d="m345 397 247-12 86 99-418 4z"/><path fill="#221a2c" d="m367 398 69-69h84l56 60z"/>
+  <path fill="#92e8fa" d="m447 337 29-25h34l23 22z"/><circle cx="384" cy="485" r="31" fill="#11121c"/><circle cx="624" cy="481" r="31" fill="#11121c"/>
+  <path stroke="#fff" stroke-opacity=".32" stroke-width="4" d="M0 332h312m452 0h196M31 344h201m610-12h89"/>
+</svg>
